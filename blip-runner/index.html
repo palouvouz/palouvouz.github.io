@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Blip Runner: ένα original platformer στον browser με κέρματα, εχθρούς και επίπεδα.">
+  <title>Blip Runner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="hud">
+      <div><span>Βαθμοί</span><strong id="score">0</strong></div>
+      <div><span>Κέρματα</span><strong id="coins">0</strong></div>
+      <div><span>Ζωές</span><strong id="lives">3</strong></div>
+      <div><span>Επίπεδο</span><strong id="level">1</strong></div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="512" aria-label="Παιχνίδι Blip Runner"></canvas>
+      <div id="overlay" class="overlay" hidden>
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+        <small>Enter ή κλικ για συνέχεια</small>
+      </div>
+    </div>
+
+    <nav class="touch" aria-label="Χειριστήρια αφής">
+      <button type="button" data-action="left" aria-label="Αριστερά">◀</button>
+      <button type="button" data-action="jump" class="jump" aria-label="Άλμα">▲</button>
+      <button type="button" data-action="right" aria-label="Δεξιά">▶</button>
+    </nav>
+  </main>
+  <script src="js/game.js"></script>
+</body>
+</html>
